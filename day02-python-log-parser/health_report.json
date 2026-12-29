@@ -1,0 +1,21 @@
+{
+  "source_file": "day01-linux-triage/app.log",
+  "total_requests": 6,
+  "unparsed_lines": 2,
+  "level_counts": {
+    "INFO": 2,
+    "ERROR": 3,
+    "WARN": 1
+  },
+  "error_rate_pct": 50.0,
+  "latency_ms": {
+    "p50": 1205.0,
+    "p95": 3012.0,
+    "max": 3012.0
+  },
+  "top_failing_endpoints": {
+    "/api/v1/checkout": 2,
+    "/api/v1/auth": 1
+  },
+  "health_status": "DEGRADED"
+}
