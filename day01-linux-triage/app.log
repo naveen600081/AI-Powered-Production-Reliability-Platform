@@ -1,0 +1,8 @@
+cat << 'EOF' > day01-linux-triage/app.log
+2026-12-29T01:10:01Z INFO  req_id=101 path=/api/v1/orders status=200 latency_ms=42
+2026-12-29T01:10:02Z ERROR req_id=102 path=/api/v1/checkout status=503 latency_ms=3012 msg="upstream db timeout"
+2026-12-29T01:10:03Z WARN  req_id=103 path=/api/v1/orders status=429 latency_ms=15 msg="rate limit exceeded"
+2026-12-29T01:10:04Z ERROR req_id=104 path=/api/v1/checkout status=503 latency_ms=2980 msg="upstream db timeout"
+2026-12-29T01:10:05Z INFO  req_id=105 path=/api/v1/health status=200 latency_ms=4
+2026-12-29T01:10:06Z ERROR req_id=106 path=/api/v1/auth status=500 latency_ms=1205 msg="redis connection refused"
+EOF
